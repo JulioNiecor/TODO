@@ -140,7 +140,7 @@ const Index = () => {
       {/* Cozy footer */}
       <footer className="border-t border-border bg-card/30 py-6 text-center">
         <p className="font-body text-sm text-muted-foreground">
-          ☕ Hecho con amor para tu productividad tranquila
+          © 2026 Julio Nieto Cordón. Todos los derechos reservados. ☕ Hecho con amor para tu productividad tranquila.
         </p>
       </footer>
     </div>
